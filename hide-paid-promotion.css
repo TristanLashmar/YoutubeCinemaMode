@@ -1,0 +1,9 @@
+/* "Includes paid promotion" overlay: thumbnails / hover previews and the player.
+   The overlay always links to this help article, whatever YouTube names the element. */
+a[href*="support.google.com/youtube/answer/10588440"],
+ytd-paid-content-overlay-renderer,
+ytm-paid-content-overlay-renderer,
+.ytp-paid-content-overlay,
+.ytp-paid-content-overlay-link {
+  display: none !important;
+}
